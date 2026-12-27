@@ -1,0 +1,24 @@
+[project]
+name = "chest-xray-final-exam"
+version = "0.1.0"
+description = "Klasifikasi penyakit paru pada citra chest X-ray (MobileNetV2, DenseNet121, Grad-CAM)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.50",
+    "tensorflow>=2.16",
+    "numpy",
+    "pillow",
+    "pandas",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+train = ["kagglehub", "scikit-learn", "seaborn", "jupyter"]
+dev = ["pytest"]
+
+[tool.pdm]
+distribution = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

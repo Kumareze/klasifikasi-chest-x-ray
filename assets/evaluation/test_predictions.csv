@@ -1,0 +1,878 @@
+path,label,pred_MobileNetV2,conf_MobileNetV2,pred_DenseNet121,conf_DenseNet121
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-477.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9987
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-262.png,COVID,COVID,0.9831,COVID,0.9138
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8037.png,Normal,Normal,0.8175,Normal,0.5877
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1089.png,Viral Pneumonia,Viral Pneumonia,0.83,Viral Pneumonia,0.9917
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-182.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,1.0
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-633.png,Viral Pneumonia,Viral Pneumonia,0.9714,Viral Pneumonia,0.958
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3171.png,COVID,Lung_Opacity,0.4291,Normal,0.7799
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2074.png,COVID,COVID,0.9591,COVID,0.7917
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-557.png,Viral Pneumonia,Viral Pneumonia,0.9995,Viral Pneumonia,1.0
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1762.png,COVID,COVID,1.0,COVID,0.9966
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-408.png,Viral Pneumonia,Viral Pneumonia,0.9784,Viral Pneumonia,0.9745
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-521.png,Normal,Viral Pneumonia,0.7324,Normal,0.4975
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-801.png,COVID,COVID,0.7827,COVID,0.9052
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-838.png,Viral Pneumonia,Viral Pneumonia,0.9996,Viral Pneumonia,0.9993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2810.png,Lung_Opacity,Lung_Opacity,0.5626,Normal,0.6433
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8876.png,Normal,Normal,0.8784,Normal,0.86
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6890.png,Normal,Normal,0.6439,Lung_Opacity,0.4961
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3468.png,COVID,Normal,0.5468,COVID,0.7714
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-499.png,Viral Pneumonia,Viral Pneumonia,0.9995,Viral Pneumonia,0.9994
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6640.png,Normal,Normal,0.781,Normal,0.7508
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2145.png,Lung_Opacity,Lung_Opacity,0.9538,Lung_Opacity,0.6903
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4933.png,Lung_Opacity,Lung_Opacity,0.9521,Lung_Opacity,0.9602
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8273.png,Normal,Normal,0.7588,Normal,0.9101
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3600.png,COVID,Normal,0.4663,Normal,0.5249
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-571.png,Viral Pneumonia,Viral Pneumonia,0.999,Viral Pneumonia,0.9998
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1055.png,Lung_Opacity,Lung_Opacity,0.9935,Lung_Opacity,0.9801
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1704.png,COVID,COVID,0.9984,COVID,0.9817
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5960.png,Lung_Opacity,COVID,0.8426,COVID,0.5928
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-231.png,Viral Pneumonia,Viral Pneumonia,0.9996,Viral Pneumonia,0.9996
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-514.png,COVID,COVID,0.9999,COVID,0.9997
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-588.png,Normal,Normal,0.741,Normal,0.9439
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5486.png,Lung_Opacity,Lung_Opacity,0.8858,Lung_Opacity,0.7981
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2710.png,COVID,COVID,0.8807,COVID,0.9299
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7491.png,Normal,Lung_Opacity,0.7359,COVID,0.4026
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2965.png,Lung_Opacity,Lung_Opacity,0.9886,Lung_Opacity,0.6281
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-510.png,Viral Pneumonia,Viral Pneumonia,0.9855,Viral Pneumonia,0.9529
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4421.png,Normal,Normal,0.847,Normal,0.7601
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-474.png,Viral Pneumonia,Viral Pneumonia,0.9837,Viral Pneumonia,0.9978
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2090.png,COVID,COVID,0.9993,COVID,0.8077
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1339.png,COVID,COVID,0.9995,COVID,0.9891
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5781.png,Lung_Opacity,Lung_Opacity,0.9856,Lung_Opacity,0.972
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3009.png,COVID,COVID,0.9978,COVID,0.8456
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9632.png,Normal,Lung_Opacity,0.8583,Lung_Opacity,0.9369
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2358.png,Normal,Normal,0.8286,Normal,0.9454
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6960.png,Normal,Normal,0.9188,Normal,0.5907
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7658.png,Normal,Normal,0.903,Normal,0.6435
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4278.png,Lung_Opacity,Lung_Opacity,0.7985,Lung_Opacity,0.7061
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2983.png,COVID,COVID,0.9889,COVID,0.9978
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-30.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9773
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1169.png,Lung_Opacity,Lung_Opacity,0.999,Lung_Opacity,0.9559
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-418.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-531.png,Viral Pneumonia,Viral Pneumonia,0.9974,Viral Pneumonia,0.9713
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9212.png,Normal,Normal,0.5108,Normal,0.6924
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5519.png,Lung_Opacity,Normal,0.6473,Lung_Opacity,0.6646
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2780.png,COVID,COVID,0.5898,COVID,0.8661
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1101.png,Lung_Opacity,Lung_Opacity,0.721,Lung_Opacity,0.796
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4127.png,Normal,Normal,0.9104,Normal,0.7142
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2219.png,COVID,COVID,0.9619,COVID,0.9867
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-997.png,COVID,COVID,0.9274,COVID,0.6351
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4118.png,Normal,Normal,0.8956,Normal,0.9468
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2482.png,COVID,Normal,0.7204,Normal,0.9528
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6768.png,Normal,Normal,0.9462,Normal,0.9669
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4759.png,Lung_Opacity,Lung_Opacity,0.976,Lung_Opacity,0.9369
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2632.png,COVID,COVID,0.9774,COVID,0.9719
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2518.png,COVID,Lung_Opacity,0.6407,COVID,0.8111
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2849.png,Normal,Normal,0.8467,Normal,0.9458
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9793.png,Normal,Normal,0.4786,Normal,0.7721
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3037.png,Normal,Normal,0.9785,Normal,0.8396
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-610.png,Lung_Opacity,COVID,0.6504,Normal,0.7042
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5780.png,Lung_Opacity,Normal,0.5425,Normal,0.8328
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-445.png,Viral Pneumonia,Viral Pneumonia,0.9995,Viral Pneumonia,0.9995
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-223.png,Viral Pneumonia,Viral Pneumonia,0.9991,Viral Pneumonia,0.9989
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9184.png,Normal,Normal,0.5775,Normal,0.6921
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7639.png,Normal,Normal,0.4962,Normal,0.7894
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8452.png,Normal,Normal,0.9699,Normal,0.9102
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-886.png,Viral Pneumonia,Viral Pneumonia,0.9995,Viral Pneumonia,0.9996
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8370.png,Normal,Normal,0.5596,Normal,0.9456
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8144.png,Normal,Lung_Opacity,0.8819,Lung_Opacity,0.736
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3146.png,COVID,COVID,0.9639,COVID,0.9569
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-74.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9853
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2037.png,Lung_Opacity,Lung_Opacity,0.9848,Lung_Opacity,0.9837
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-10.png,Viral Pneumonia,Viral Pneumonia,0.998,Viral Pneumonia,0.9888
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3309.png,COVID,COVID,0.8468,Normal,0.365
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3858.png,Lung_Opacity,Lung_Opacity,0.7455,Lung_Opacity,0.8383
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-602.png,Viral Pneumonia,Viral Pneumonia,0.9591,Normal,0.5048
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-569.png,Viral Pneumonia,Viral Pneumonia,0.9989,Viral Pneumonia,0.9989
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2925.png,COVID,COVID,0.9119,Normal,0.5414
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2085.png,Lung_Opacity,Lung_Opacity,0.687,Lung_Opacity,0.6493
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6121.png,Normal,Normal,0.5635,Normal,0.8616
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-951.png,Viral Pneumonia,Viral Pneumonia,0.9965,Viral Pneumonia,0.9993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-59.png,COVID,COVID,0.9996,COVID,0.6707
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-998.png,Viral Pneumonia,Viral Pneumonia,0.9988,Viral Pneumonia,0.7837
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-587.png,Viral Pneumonia,Viral Pneumonia,0.996,Viral Pneumonia,0.9912
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2744.png,Lung_Opacity,COVID,0.5588,COVID,0.4788
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5140.png,Lung_Opacity,Lung_Opacity,0.9175,Lung_Opacity,0.5667
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1321.png,Viral Pneumonia,Viral Pneumonia,0.998,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4039.png,Lung_Opacity,Lung_Opacity,0.8034,Lung_Opacity,0.9089
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-122.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9997
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-511.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9994
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-825.png,COVID,COVID,0.8623,Lung_Opacity,0.6453
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2525.png,Normal,Normal,0.8752,Normal,0.733
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1964.png,COVID,COVID,0.9032,Lung_Opacity,0.4333
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1968.png,COVID,Lung_Opacity,0.6782,Lung_Opacity,0.6462
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-2.png,Viral Pneumonia,Viral Pneumonia,0.9363,Viral Pneumonia,0.9959
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2500.png,COVID,COVID,0.9663,COVID,0.9487
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1010.png,COVID,COVID,0.9873,COVID,0.8939
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1354.png,COVID,COVID,0.9636,COVID,0.9629
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4670.png,Lung_Opacity,COVID,0.514,Lung_Opacity,0.5868
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3307.png,Normal,Normal,0.6035,Normal,0.7069
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3010.png,COVID,COVID,0.9935,COVID,0.9347
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1333.png,COVID,COVID,0.9963,COVID,0.9684
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3206.png,COVID,COVID,0.911,COVID,0.8241
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2725.png,COVID,COVID,0.9842,COVID,0.9022
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2251.png,COVID,Normal,0.8067,COVID,0.8957
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1089.png,COVID,COVID,0.9421,COVID,0.9745
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2829.png,Lung_Opacity,Lung_Opacity,0.9386,Lung_Opacity,0.9777
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1045.png,Lung_Opacity,COVID,0.4022,Viral Pneumonia,0.3977
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1136.png,Lung_Opacity,Normal,0.9848,Normal,0.9501
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-432.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,1.0
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8554.png,Normal,Lung_Opacity,0.8741,Normal,0.5723
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-919.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2197.png,Normal,Lung_Opacity,0.4698,COVID,0.6137
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3769.png,Lung_Opacity,Lung_Opacity,0.8967,Lung_Opacity,0.5734
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4737.png,Normal,Normal,0.7089,Normal,0.7806
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-846.png,COVID,COVID,0.9851,COVID,0.9598
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4310.png,Lung_Opacity,Normal,0.853,Normal,0.5041
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4835.png,Normal,Lung_Opacity,0.9943,Lung_Opacity,0.8022
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4908.png,Normal,Normal,0.4975,Normal,0.4652
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2576.png,Lung_Opacity,Lung_Opacity,0.9609,Lung_Opacity,0.786
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1264.png,Viral Pneumonia,Viral Pneumonia,0.9131,Viral Pneumonia,0.9207
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-311.png,Viral Pneumonia,Viral Pneumonia,0.9725,Viral Pneumonia,0.9022
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-239.png,COVID,COVID,0.8175,COVID,0.7923
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3740.png,Normal,Normal,0.8817,Normal,0.6111
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-398.png,COVID,Lung_Opacity,0.6505,Normal,0.4715
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2015.png,COVID,COVID,0.963,COVID,0.7318
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1689.png,Normal,Normal,0.917,Normal,0.6395
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4533.png,Lung_Opacity,COVID,0.4568,Lung_Opacity,0.5395
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4699.png,Lung_Opacity,Lung_Opacity,0.9974,Lung_Opacity,0.9856
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1048.png,Viral Pneumonia,Viral Pneumonia,0.9992,Viral Pneumonia,0.9968
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4713.png,Lung_Opacity,COVID,0.5503,Lung_Opacity,0.826
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5083.png,Lung_Opacity,Lung_Opacity,0.983,Lung_Opacity,0.9796
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2496.png,COVID,COVID,0.9976,COVID,0.9992
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-679.png,Viral Pneumonia,Viral Pneumonia,0.9805,Viral Pneumonia,0.9354
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2957.png,Lung_Opacity,Lung_Opacity,0.9735,Lung_Opacity,0.991
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3209.png,Lung_Opacity,Lung_Opacity,0.9948,Lung_Opacity,0.9052
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3562.png,COVID,COVID,0.6758,COVID,0.5029
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7865.png,Normal,Normal,0.8107,Normal,0.8109
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3899.png,Lung_Opacity,Lung_Opacity,0.9182,COVID,0.5063
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2209.png,COVID,COVID,0.9789,COVID,0.7216
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-511.png,COVID,COVID,0.9989,COVID,0.9802
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-455.png,Viral Pneumonia,Viral Pneumonia,0.9641,Viral Pneumonia,0.998
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1848.png,Lung_Opacity,Normal,0.4339,Normal,0.687
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1559.png,Lung_Opacity,Lung_Opacity,0.9105,Lung_Opacity,0.4323
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7557.png,Normal,Normal,0.9074,Normal,0.7766
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2485.png,Lung_Opacity,Lung_Opacity,0.9694,Lung_Opacity,0.9059
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1302.png,Viral Pneumonia,Viral Pneumonia,0.9934,Viral Pneumonia,0.8941
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9020.png,Normal,Normal,0.8751,Normal,0.9108
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2112.png,COVID,COVID,0.7577,COVID,0.6995
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3565.png,COVID,COVID,0.5565,COVID,0.6874
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-29.png,Normal,Normal,0.632,Normal,0.61
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1117.png,Lung_Opacity,Lung_Opacity,0.9986,Lung_Opacity,0.9828
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-603.png,COVID,COVID,0.9995,COVID,0.9886
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-392.png,COVID,COVID,0.9835,COVID,0.9983
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-437.png,Viral Pneumonia,Viral Pneumonia,0.9996,Viral Pneumonia,0.9997
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1090.png,COVID,COVID,0.9281,Lung_Opacity,0.5183
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3181.png,COVID,COVID,0.9835,COVID,0.8602
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1484.png,Lung_Opacity,Lung_Opacity,0.9426,Lung_Opacity,0.9341
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-963.png,Lung_Opacity,Lung_Opacity,0.5767,COVID,0.5787
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-597.png,Viral Pneumonia,Viral Pneumonia,0.9973,Viral Pneumonia,0.9978
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2789.png,Lung_Opacity,Lung_Opacity,0.8175,Lung_Opacity,0.6248
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2314.png,Normal,Normal,0.642,Normal,0.8191
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4498.png,Lung_Opacity,Lung_Opacity,0.9623,Lung_Opacity,0.8269
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4640.png,Lung_Opacity,Lung_Opacity,0.9689,Lung_Opacity,0.7978
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-10152.png,Normal,Normal,0.9831,Normal,0.7573
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2797.png,COVID,COVID,0.9998,COVID,0.9957
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2260.png,Lung_Opacity,Lung_Opacity,0.9958,Lung_Opacity,0.9873
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-375.png,Lung_Opacity,Lung_Opacity,0.7259,Lung_Opacity,0.7417
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1414.png,Lung_Opacity,Lung_Opacity,0.8633,Lung_Opacity,0.6351
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-672.png,Lung_Opacity,Lung_Opacity,0.9841,Lung_Opacity,0.9936
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-706.png,COVID,COVID,0.9985,COVID,0.8982
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3441.png,Normal,Normal,0.9967,Normal,0.938
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2371.png,Lung_Opacity,Lung_Opacity,0.9511,Lung_Opacity,0.5788
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-593.png,Viral Pneumonia,Viral Pneumonia,0.9915,Viral Pneumonia,0.999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-715.png,Lung_Opacity,Lung_Opacity,0.9986,Lung_Opacity,0.9822
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3258.png,Normal,Normal,0.8249,Normal,0.7143
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-300.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9998
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2168.png,COVID,COVID,0.8844,COVID,0.8851
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7133.png,Normal,Normal,0.9608,Normal,0.8916
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2125.png,Lung_Opacity,Lung_Opacity,0.7157,COVID,0.8734
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6951.png,Normal,Lung_Opacity,0.7279,Lung_Opacity,0.6804
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-490.png,COVID,COVID,0.9826,COVID,0.9668
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2396.png,COVID,COVID,0.9692,COVID,0.9275
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-576.png,Viral Pneumonia,Viral Pneumonia,0.9965,Viral Pneumonia,0.9924
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3630.png,Lung_Opacity,Lung_Opacity,0.5988,Lung_Opacity,0.4758
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-897.png,Normal,Normal,0.8767,Normal,0.8735
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2089.png,Normal,Normal,0.9676,Normal,0.9625
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7801.png,Normal,Normal,0.9412,Normal,0.8202
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5134.png,Lung_Opacity,Normal,0.5158,Lung_Opacity,0.5839
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2998.png,Lung_Opacity,Lung_Opacity,0.9853,Lung_Opacity,0.9176
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-286.png,COVID,COVID,0.7837,COVID,0.8534
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2949.png,COVID,COVID,0.7586,COVID,0.8349
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5758.png,Lung_Opacity,Lung_Opacity,0.4647,Lung_Opacity,0.6551
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1700.png,COVID,COVID,0.9929,COVID,0.9502
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1629.png,Normal,Normal,0.6135,Normal,0.7324
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1179.png,Viral Pneumonia,Viral Pneumonia,0.9987,Viral Pneumonia,0.9969
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1711.png,Lung_Opacity,Lung_Opacity,0.9959,Lung_Opacity,0.9883
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-710.png,COVID,COVID,0.9084,COVID,0.9874
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-143.png,Viral Pneumonia,Viral Pneumonia,0.5205,Viral Pneumonia,0.7814
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5332.png,Lung_Opacity,Normal,0.5897,Normal,0.8132
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3146.png,Lung_Opacity,Lung_Opacity,0.8935,Lung_Opacity,0.6671
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-600.png,Viral Pneumonia,Viral Pneumonia,0.9842,Viral Pneumonia,0.9727
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2418.png,COVID,COVID,0.988,COVID,0.8305
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2764.png,COVID,COVID,0.9917,COVID,0.9178
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1222.png,COVID,COVID,0.991,COVID,0.8602
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-178.png,Viral Pneumonia,Viral Pneumonia,0.9206,Viral Pneumonia,0.8076
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-333.png,Viral Pneumonia,Viral Pneumonia,0.8655,Viral Pneumonia,0.699
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2628.png,Lung_Opacity,Lung_Opacity,0.9979,Lung_Opacity,0.8859
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5185.png,Lung_Opacity,Lung_Opacity,0.9913,Lung_Opacity,0.9674
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4369.png,Lung_Opacity,COVID,0.7068,COVID,0.7068
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3193.png,Lung_Opacity,Lung_Opacity,0.9978,Lung_Opacity,0.9914
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1121.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,1.0
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3576.png,Lung_Opacity,Lung_Opacity,0.5339,Lung_Opacity,0.7543
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1336.png,COVID,COVID,0.8146,COVID,0.9789
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4085.png,Lung_Opacity,Lung_Opacity,0.7781,Lung_Opacity,0.9267
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1870.png,COVID,COVID,0.9944,COVID,0.9798
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3678.png,Lung_Opacity,Lung_Opacity,0.9588,Lung_Opacity,0.9615
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-794.png,Viral Pneumonia,Viral Pneumonia,0.9988,Viral Pneumonia,0.9994
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2547.png,COVID,COVID,0.9259,COVID,0.9188
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-363.png,Viral Pneumonia,Viral Pneumonia,0.9627,Viral Pneumonia,0.9611
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3538.png,Lung_Opacity,Lung_Opacity,0.9826,Lung_Opacity,0.9232
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1021.png,COVID,Normal,0.5319,Normal,0.5179
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2521.png,COVID,COVID,0.8849,Normal,0.7993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-920.png,COVID,COVID,0.9926,COVID,0.7753
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3608.png,COVID,COVID,0.9731,COVID,0.9606
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5180.png,Lung_Opacity,Lung_Opacity,0.9995,Lung_Opacity,0.975
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8981.png,Normal,Normal,0.9301,Normal,0.6518
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-976.png,Viral Pneumonia,Viral Pneumonia,0.9995,Viral Pneumonia,0.9995
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3286.png,Normal,Normal,0.9871,Normal,0.972
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9778.png,Normal,Normal,0.9271,Normal,0.9597
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1044.png,COVID,COVID,0.4705,COVID,0.4736
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2741.png,COVID,COVID,0.9932,COVID,0.9675
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1137.png,Viral Pneumonia,Viral Pneumonia,0.9993,Viral Pneumonia,0.9692
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-165.png,Normal,Normal,0.9669,Normal,0.9815
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-65.png,COVID,COVID,0.9926,COVID,0.867
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8430.png,Normal,Normal,0.6007,Normal,0.8979
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1551.png,Normal,Normal,0.6164,Normal,0.9304
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-560.png,Viral Pneumonia,Viral Pneumonia,0.9989,Viral Pneumonia,0.9997
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1598.png,Lung_Opacity,Lung_Opacity,0.9877,Lung_Opacity,0.9656
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5276.png,Normal,Lung_Opacity,0.6049,Normal,0.557
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1345.png,Normal,Normal,0.9869,Normal,0.9892
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3198.png,COVID,COVID,0.4295,COVID,0.6795
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5651.png,Normal,Normal,0.9864,Normal,0.8497
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5966.png,Normal,Normal,0.9456,Normal,0.8394
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-10128.png,Normal,Normal,0.845,Normal,0.7053
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-541.png,Viral Pneumonia,Viral Pneumonia,0.9991,Viral Pneumonia,0.9949
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9214.png,Normal,Normal,0.8153,Normal,0.8965
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1439.png,COVID,COVID,0.9025,COVID,0.8097
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-972.png,Viral Pneumonia,Viral Pneumonia,0.9912,Viral Pneumonia,0.9876
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2416.png,COVID,COVID,0.988,COVID,0.8305
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2402.png,Lung_Opacity,Lung_Opacity,0.9462,Lung_Opacity,0.9613
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-535.png,COVID,COVID,0.9883,COVID,0.8735
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1035.png,COVID,Lung_Opacity,0.8567,Lung_Opacity,0.9079
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5503.png,Lung_Opacity,Lung_Opacity,0.9112,COVID,0.4693
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1311.png,Viral Pneumonia,Viral Pneumonia,0.9923,Viral Pneumonia,0.9732
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-456.png,Lung_Opacity,Normal,0.9607,Normal,0.9537
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1105.png,Viral Pneumonia,Viral Pneumonia,0.9984,Viral Pneumonia,0.9993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-422.png,Lung_Opacity,Lung_Opacity,0.8069,Lung_Opacity,0.6485
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4788.png,Normal,Normal,0.7624,Normal,0.4892
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1215.png,COVID,COVID,0.9967,COVID,0.9981
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2368.png,Lung_Opacity,Lung_Opacity,0.993,Lung_Opacity,0.908
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-582.png,COVID,COVID,0.7725,COVID,0.7832
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5235.png,Lung_Opacity,Lung_Opacity,0.9956,Lung_Opacity,0.8415
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5237.png,Lung_Opacity,Lung_Opacity,0.7133,Lung_Opacity,0.9085
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-810.png,Viral Pneumonia,Viral Pneumonia,0.9919,Viral Pneumonia,0.9958
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-335.png,COVID,COVID,0.5991,COVID,0.5643
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9613.png,Normal,Normal,0.8941,Normal,0.9459
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6872.png,Normal,Normal,0.6193,COVID,0.3556
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2292.png,Lung_Opacity,COVID,0.7011,COVID,0.6875
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4541.png,Lung_Opacity,Lung_Opacity,0.55,COVID,0.5597
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-670.png,Viral Pneumonia,Viral Pneumonia,0.99,Viral Pneumonia,0.9084
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-629.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.99
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3428.png,COVID,COVID,0.9752,COVID,0.888
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2020.png,Lung_Opacity,Lung_Opacity,0.9933,Lung_Opacity,0.9794
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5362.png,Lung_Opacity,Normal,0.4899,COVID,0.6588
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-136.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9988
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-798.png,COVID,COVID,0.9714,COVID,0.9779
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3009.png,Lung_Opacity,Normal,0.8031,Normal,0.9042
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5250.png,Lung_Opacity,Lung_Opacity,0.9957,Lung_Opacity,0.986
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6432.png,Normal,Normal,0.7519,Normal,0.787
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-654.png,Normal,Normal,0.895,Normal,0.9514
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-536.png,Normal,Viral Pneumonia,0.6235,Viral Pneumonia,0.8839
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2453.png,COVID,COVID,0.9699,COVID,0.8806
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-665.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9997
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8745.png,Normal,Normal,0.9923,Normal,0.9173
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1344.png,Lung_Opacity,Lung_Opacity,0.7721,Lung_Opacity,0.5251
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3852.png,Lung_Opacity,Lung_Opacity,0.9783,COVID,0.5498
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1042.png,Viral Pneumonia,Viral Pneumonia,0.9912,Viral Pneumonia,0.9893
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3730.png,Lung_Opacity,Lung_Opacity,0.9496,Lung_Opacity,0.851
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-461.png,Normal,Normal,0.9711,Normal,0.9803
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1007.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9502
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2213.png,COVID,COVID,0.8285,COVID,0.8221
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5598.png,Normal,Normal,0.9317,Normal,0.8775
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2799.png,Normal,Normal,0.9725,Normal,0.8857
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4283.png,Normal,Normal,0.9316,Normal,0.747
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1431.png,Lung_Opacity,Lung_Opacity,0.9992,Lung_Opacity,0.9123
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1281.png,Viral Pneumonia,Viral Pneumonia,0.9946,Viral Pneumonia,0.9517
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-534.png,Viral Pneumonia,Viral Pneumonia,0.9955,Viral Pneumonia,0.9831
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-134.png,Viral Pneumonia,Viral Pneumonia,0.9919,Viral Pneumonia,0.993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-316.png,COVID,Lung_Opacity,0.6021,COVID,0.9716
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2238.png,Lung_Opacity,Lung_Opacity,0.7471,Lung_Opacity,0.8909
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1653.png,Normal,Normal,0.8717,Normal,0.9716
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2929.png,Lung_Opacity,Normal,0.5621,Normal,0.4233
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3204.png,Lung_Opacity,Lung_Opacity,0.5883,COVID,0.4656
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-826.png,Normal,Viral Pneumonia,0.5422,Normal,0.8834
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-801.png,Viral Pneumonia,Viral Pneumonia,0.9755,Viral Pneumonia,0.9775
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-360.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9995
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2208.png,COVID,COVID,0.8864,Normal,0.3836
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2843.png,COVID,COVID,0.8949,COVID,0.9929
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2063.png,Normal,Normal,0.9955,Normal,0.9907
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1549.png,COVID,COVID,0.9745,COVID,0.8834
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3576.png,Normal,Lung_Opacity,0.5649,Normal,0.4928
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-798.png,Lung_Opacity,Lung_Opacity,0.9719,Lung_Opacity,0.9936
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-398.png,Viral Pneumonia,Viral Pneumonia,0.9897,Viral Pneumonia,0.9992
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-882.png,Normal,Normal,0.6464,Normal,0.9265
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1014.png,Viral Pneumonia,Viral Pneumonia,0.9734,Viral Pneumonia,0.9874
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1061.png,COVID,COVID,0.9877,Lung_Opacity,0.6269
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4944.png,Lung_Opacity,Normal,0.8246,Normal,0.874
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3445.png,Normal,Normal,0.8135,Normal,0.5528
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-613.png,COVID,COVID,0.6746,COVID,0.6759
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-544.png,Lung_Opacity,Lung_Opacity,0.7235,Lung_Opacity,0.8865
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-797.png,Normal,Normal,0.866,Normal,0.713
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3196.png,COVID,COVID,0.7354,COVID,0.4436
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4505.png,Lung_Opacity,Lung_Opacity,0.8611,Lung_Opacity,0.8735
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1238.png,Viral Pneumonia,Viral Pneumonia,0.996,Viral Pneumonia,0.9755
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1897.png,COVID,COVID,0.8159,Lung_Opacity,0.7018
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5328.png,Normal,Lung_Opacity,0.8274,Lung_Opacity,0.8553
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3868.png,Lung_Opacity,Lung_Opacity,0.9746,Lung_Opacity,0.9601
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3855.png,Lung_Opacity,Normal,0.5774,Lung_Opacity,0.6213
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-453.png,COVID,COVID,0.8622,COVID,0.9015
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5257.png,Lung_Opacity,Lung_Opacity,0.9263,Lung_Opacity,0.943
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3514.png,COVID,COVID,0.9974,COVID,0.9927
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4985.png,Lung_Opacity,Lung_Opacity,0.5068,Lung_Opacity,0.4207
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3733.png,Lung_Opacity,Lung_Opacity,0.9843,Lung_Opacity,0.7179
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-638.png,Viral Pneumonia,Viral Pneumonia,0.9994,Viral Pneumonia,0.9982
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-332.png,COVID,COVID,0.7197,Lung_Opacity,0.7482
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1160.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-329.png,Normal,Normal,0.9441,Normal,0.9766
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1974.png,Normal,Normal,0.9449,Normal,0.8702
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6784.png,Normal,Normal,0.8766,Normal,0.5799
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-62.png,Viral Pneumonia,Viral Pneumonia,0.9978,Viral Pneumonia,0.9969
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-374.png,COVID,COVID,0.9999,COVID,0.99
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1780.png,COVID,COVID,0.9973,COVID,0.904
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9797.png,Normal,Normal,0.9897,Normal,0.9818
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2624.png,Lung_Opacity,Lung_Opacity,0.9415,Lung_Opacity,0.9666
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5852.png,Lung_Opacity,Lung_Opacity,0.997,Lung_Opacity,0.9665
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3763.png,Lung_Opacity,Lung_Opacity,0.6037,Lung_Opacity,0.8512
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4491.png,Lung_Opacity,Lung_Opacity,0.9932,Lung_Opacity,0.8925
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3249.png,Normal,Normal,0.7773,Normal,0.9169
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5084.png,Lung_Opacity,Lung_Opacity,0.9902,Lung_Opacity,0.968
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-249.png,Lung_Opacity,Lung_Opacity,0.9868,Lung_Opacity,0.958
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1303.png,Viral Pneumonia,Viral Pneumonia,0.9846,Viral Pneumonia,0.9932
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3173.png,Lung_Opacity,Lung_Opacity,0.8811,Lung_Opacity,0.9836
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2726.png,Lung_Opacity,Lung_Opacity,0.9527,Lung_Opacity,0.5943
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2434.png,COVID,COVID,0.9865,COVID,0.9988
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-195.png,Viral Pneumonia,Viral Pneumonia,0.9992,Viral Pneumonia,0.989
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6488.png,Normal,Normal,0.9223,Normal,0.8501
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3935.png,Lung_Opacity,Lung_Opacity,0.9903,Lung_Opacity,0.9872
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-613.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3292.png,COVID,COVID,0.9813,COVID,0.9381
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4914.png,Normal,Normal,0.9875,Normal,0.9848
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-202.png,COVID,Lung_Opacity,0.5688,COVID,0.7084
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-404.png,Viral Pneumonia,Viral Pneumonia,0.9988,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4341.png,Lung_Opacity,Lung_Opacity,0.9996,Lung_Opacity,0.9586
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1986.png,COVID,COVID,0.8943,COVID,0.9929
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6061.png,Normal,Normal,0.9535,Normal,0.982
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1023.png,Lung_Opacity,Lung_Opacity,0.9922,Lung_Opacity,0.98
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1327.png,Viral Pneumonia,Viral Pneumonia,0.9976,Viral Pneumonia,0.9867
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2429.png,Lung_Opacity,Lung_Opacity,0.8513,Lung_Opacity,0.9093
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-79.png,Normal,Normal,0.9356,Normal,0.9331
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2009.png,COVID,COVID,0.7997,COVID,0.8995
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-148.png,Viral Pneumonia,Viral Pneumonia,0.97,Normal,0.6978
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1294.png,COVID,COVID,0.9997,COVID,0.9884
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-769.png,Lung_Opacity,Lung_Opacity,0.8302,Lung_Opacity,0.9098
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8930.png,Normal,Normal,0.9788,Normal,0.9199
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-411.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,1.0
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5927.png,Lung_Opacity,Lung_Opacity,0.993,Lung_Opacity,0.9934
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2692.png,Lung_Opacity,Lung_Opacity,0.7614,COVID,0.6211
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-236.png,Viral Pneumonia,Viral Pneumonia,0.9976,Viral Pneumonia,0.9896
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2497.png,COVID,COVID,0.7445,COVID,0.6163
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1275.png,COVID,Lung_Opacity,0.833,COVID,0.7495
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6358.png,Normal,Normal,0.9119,Normal,0.868
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7849.png,Normal,Normal,0.9914,Normal,0.8908
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1200.png,Viral Pneumonia,Viral Pneumonia,0.9938,Viral Pneumonia,0.9422
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1064.png,Viral Pneumonia,Viral Pneumonia,0.9987,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2846.png,Lung_Opacity,COVID,0.8395,COVID,0.7515
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3190.png,COVID,COVID,0.9974,COVID,0.9182
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3369.png,Normal,Normal,0.9248,Normal,0.9948
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8723.png,Normal,Normal,0.9015,Normal,0.8066
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8509.png,Normal,COVID,0.555,COVID,0.6754
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-193.png,Lung_Opacity,Lung_Opacity,0.7406,Normal,0.6403
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-279.png,COVID,COVID,0.9385,COVID,0.993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-61.png,Viral Pneumonia,Viral Pneumonia,0.9969,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1465.png,COVID,COVID,0.8611,COVID,0.7407
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-238.png,Viral Pneumonia,Viral Pneumonia,0.9587,Viral Pneumonia,0.908
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5477.png,Lung_Opacity,Lung_Opacity,0.9937,Lung_Opacity,0.9226
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-740.png,Lung_Opacity,Lung_Opacity,0.9979,Lung_Opacity,0.8814
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4382.png,Lung_Opacity,Lung_Opacity,0.9982,Lung_Opacity,0.9324
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6799.png,Normal,Normal,0.8083,Normal,0.7546
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1335.png,COVID,COVID,0.995,COVID,0.9557
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2421.png,COVID,COVID,0.9693,COVID,0.9696
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-702.png,Viral Pneumonia,Viral Pneumonia,0.9904,Viral Pneumonia,0.8496
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-734.png,Lung_Opacity,Lung_Opacity,0.967,Lung_Opacity,0.7444
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6587.png,Normal,Normal,0.6473,Lung_Opacity,0.7792
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-472.png,Normal,Viral Pneumonia,0.8414,Normal,0.7082
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2689.png,COVID,Normal,0.5323,Normal,0.6344
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-86.png,Lung_Opacity,Normal,0.4548,Normal,0.6025
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2162.png,Lung_Opacity,Lung_Opacity,0.9245,Lung_Opacity,0.6311
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3325.png,Lung_Opacity,Lung_Opacity,0.8525,Lung_Opacity,0.9005
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5495.png,Lung_Opacity,Normal,0.8292,Normal,0.869
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-86.png,COVID,COVID,0.6797,COVID,0.718
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2647.png,Normal,Lung_Opacity,0.5344,Lung_Opacity,0.6987
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1157.png,Viral Pneumonia,Viral Pneumonia,0.9992,Viral Pneumonia,0.9972
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2622.png,COVID,COVID,0.9255,COVID,0.9841
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2999.png,Lung_Opacity,Lung_Opacity,0.6897,Lung_Opacity,0.6246
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-237.png,Viral Pneumonia,Viral Pneumonia,0.943,Viral Pneumonia,0.9627
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3972.png,Normal,Normal,0.7821,Normal,0.6268
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3564.png,COVID,Lung_Opacity,0.527,COVID,0.6293
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9946.png,Normal,Normal,0.9778,Normal,0.9491
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-507.png,COVID,COVID,0.9945,Lung_Opacity,0.8163
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9851.png,Normal,Normal,0.5707,Normal,0.6787
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1077.png,Viral Pneumonia,Viral Pneumonia,0.9386,Viral Pneumonia,0.9224
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4064.png,Lung_Opacity,Normal,0.7142,Normal,0.6473
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2024.png,COVID,COVID,0.9909,COVID,0.717
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1536.png,Normal,Normal,0.6641,Normal,0.9828
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-757.png,Viral Pneumonia,Viral Pneumonia,0.9982,Viral Pneumonia,0.9996
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4951.png,Normal,Normal,0.4617,Lung_Opacity,0.4514
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3421.png,Normal,Normal,0.9686,Normal,0.8899
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3460.png,COVID,COVID,0.5589,Normal,0.4879
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3735.png,Lung_Opacity,Lung_Opacity,0.9618,Lung_Opacity,0.8303
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3111.png,COVID,COVID,0.9948,COVID,0.8982
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5231.png,Lung_Opacity,Lung_Opacity,0.9728,COVID,0.5118
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9075.png,Normal,Normal,0.9693,Normal,0.9176
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3478.png,Normal,Normal,0.5381,Normal,0.4306
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-210.png,Viral Pneumonia,Viral Pneumonia,0.9955,Viral Pneumonia,0.9928
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-656.png,COVID,COVID,0.6687,COVID,0.9529
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7064.png,Normal,Normal,0.9151,Normal,0.9926
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9455.png,Normal,Normal,0.904,Normal,0.9181
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5517.png,Normal,Normal,0.6926,Normal,0.6953
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2740.png,Lung_Opacity,COVID,0.537,Normal,0.4305
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-915.png,Viral Pneumonia,Viral Pneumonia,0.9992,Viral Pneumonia,0.9988
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-577.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9995
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1267.png,COVID,COVID,0.7613,COVID,0.7941
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1577.png,Lung_Opacity,Lung_Opacity,0.9972,Lung_Opacity,0.9751
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1240.png,Normal,Normal,0.9606,Normal,0.9388
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-542.png,Viral Pneumonia,Viral Pneumonia,0.9994,Viral Pneumonia,1.0
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2446.png,Lung_Opacity,Lung_Opacity,0.9843,Lung_Opacity,0.9373
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7349.png,Normal,Normal,0.8315,Normal,0.9173
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2968.png,Lung_Opacity,Normal,0.7967,Normal,0.5426
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9743.png,Normal,Normal,0.4236,Lung_Opacity,0.9474
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-950.png,Viral Pneumonia,Viral Pneumonia,0.972,Viral Pneumonia,0.9665
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5622.png,Lung_Opacity,Lung_Opacity,0.7842,Lung_Opacity,0.5905
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2230.png,Lung_Opacity,Normal,0.9126,Lung_Opacity,0.6777
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2044.png,Lung_Opacity,Normal,0.4414,Lung_Opacity,0.7166
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2724.png,COVID,Normal,0.5337,COVID,0.4859
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-32.png,Lung_Opacity,COVID,0.7734,Lung_Opacity,0.7031
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2327.png,Lung_Opacity,Normal,0.6921,Normal,0.6028
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5996.png,Normal,Normal,0.9455,Normal,0.853
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-467.png,COVID,Normal,0.3517,COVID,0.436
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-184.png,Lung_Opacity,Lung_Opacity,0.9158,Lung_Opacity,0.8973
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4833.png,Normal,Lung_Opacity,0.9066,Lung_Opacity,0.7853
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-140.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9889
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2750.png,COVID,COVID,0.7287,COVID,0.88
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2617.png,COVID,Lung_Opacity,0.5793,COVID,0.9089
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2613.png,COVID,COVID,0.9903,COVID,0.9448
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-777.png,Viral Pneumonia,Viral Pneumonia,0.9998,Viral Pneumonia,0.9972
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1887.png,COVID,Viral Pneumonia,0.4274,COVID,0.6798
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1040.png,Viral Pneumonia,Viral Pneumonia,0.9982,Viral Pneumonia,0.9994
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1617.png,Lung_Opacity,Lung_Opacity,0.8597,Lung_Opacity,0.6193
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6529.png,Normal,Normal,0.907,Normal,0.7897
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3989.png,Lung_Opacity,Lung_Opacity,0.8501,Normal,0.4719
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-896.png,Viral Pneumonia,Viral Pneumonia,0.9937,Viral Pneumonia,0.9998
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3139.png,Normal,Lung_Opacity,0.7248,COVID,0.6656
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9943.png,Normal,Normal,0.9242,Normal,0.9501
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-358.png,COVID,COVID,0.9642,COVID,0.9938
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-557.png,COVID,Normal,0.6807,Normal,0.4284
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-197.png,Viral Pneumonia,Viral Pneumonia,0.9923,Viral Pneumonia,0.9855
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2903.png,COVID,COVID,0.9918,COVID,0.9828
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1209.png,COVID,COVID,0.9672,COVID,0.9435
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4233.png,Normal,Normal,0.625,Lung_Opacity,0.4162
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8204.png,Normal,Normal,0.863,Normal,0.9478
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-60.png,Viral Pneumonia,Viral Pneumonia,0.9895,Viral Pneumonia,0.9367
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-992.png,Viral Pneumonia,Viral Pneumonia,0.9964,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-405.png,Lung_Opacity,Lung_Opacity,0.7424,Lung_Opacity,0.9754
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1192.png,Lung_Opacity,COVID,0.4406,COVID,0.5372
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5935.png,Lung_Opacity,Normal,0.449,Normal,0.505
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1033.png,COVID,COVID,0.9615,COVID,0.6942
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3291.png,Lung_Opacity,Lung_Opacity,0.472,COVID,0.6435
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1600.png,COVID,COVID,0.9709,COVID,0.7678
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-53.png,COVID,COVID,0.999,COVID,0.9739
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2658.png,COVID,COVID,0.9802,COVID,0.7015
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8136.png,Normal,Normal,0.8777,Normal,0.9719
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3588.png,Lung_Opacity,Lung_Opacity,0.9812,Lung_Opacity,0.9802
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5524.png,Normal,Normal,0.7593,Normal,0.4771
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1487.png,COVID,COVID,0.9999,COVID,0.9998
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-993.png,Viral Pneumonia,Viral Pneumonia,0.9324,Viral Pneumonia,0.9376
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-535.png,Viral Pneumonia,Viral Pneumonia,0.999,Viral Pneumonia,0.9929
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-631.png,COVID,COVID,0.9891,COVID,0.9342
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2118.png,Normal,Normal,0.5446,COVID,0.8129
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-213.png,Viral Pneumonia,Viral Pneumonia,0.9974,Viral Pneumonia,0.9993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-80.png,COVID,COVID,0.991,COVID,0.9113
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-551.png,Lung_Opacity,COVID,0.6415,COVID,0.6258
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1818.png,Lung_Opacity,Lung_Opacity,0.5639,Lung_Opacity,0.868
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1118.png,COVID,COVID,0.9306,COVID,0.9414
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4899.png,Lung_Opacity,COVID,0.8287,COVID,0.6109
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1256.png,COVID,COVID,0.7171,COVID,0.9237
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2067.png,Normal,Normal,0.4166,Normal,0.3692
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1322.png,COVID,COVID,0.958,COVID,0.7869
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5841.png,Lung_Opacity,Lung_Opacity,0.9911,Lung_Opacity,0.9299
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-428.png,Viral Pneumonia,Viral Pneumonia,0.9943,Viral Pneumonia,0.9919
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6255.png,Normal,Normal,0.9822,Normal,0.9025
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1053.png,Viral Pneumonia,Viral Pneumonia,0.7843,Viral Pneumonia,0.8783
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1166.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9959
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-399.png,Viral Pneumonia,Viral Pneumonia,0.9964,Viral Pneumonia,0.997
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7745.png,Normal,COVID,0.4731,Lung_Opacity,0.8339
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2266.png,COVID,COVID,0.5354,COVID,0.9909
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4504.png,Lung_Opacity,Lung_Opacity,0.9323,Lung_Opacity,0.7112
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-447.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9994
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3464.png,COVID,COVID,0.7339,COVID,0.8054
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2202.png,COVID,COVID,0.5944,Normal,0.5889
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-772.png,Viral Pneumonia,Viral Pneumonia,0.9993,Viral Pneumonia,0.9853
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3339.png,COVID,Normal,0.3737,COVID,0.6087
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1900.png,Normal,Normal,0.5453,Normal,0.6833
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-669.png,Viral Pneumonia,Viral Pneumonia,0.9397,Viral Pneumonia,0.9694
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3288.png,Normal,Normal,0.8905,Normal,0.8798
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4148.png,Lung_Opacity,Lung_Opacity,0.9866,Lung_Opacity,0.841
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9884.png,Normal,Lung_Opacity,0.4851,Normal,0.8252
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3076.png,Normal,Normal,0.8371,Normal,0.7311
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4667.png,Lung_Opacity,Lung_Opacity,0.9188,Lung_Opacity,0.8792
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1079.png,Viral Pneumonia,Viral Pneumonia,0.9959,Viral Pneumonia,0.9934
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-635.png,Viral Pneumonia,Viral Pneumonia,0.9982,Viral Pneumonia,0.9887
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2377.png,COVID,COVID,0.8292,COVID,0.5962
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2886.png,Lung_Opacity,Lung_Opacity,0.9917,Lung_Opacity,0.9597
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-202.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9926
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-45.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9991
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3479.png,Lung_Opacity,COVID,0.6819,Normal,0.491
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8365.png,Normal,Normal,0.7879,Normal,0.8608
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-344.png,COVID,COVID,0.6212,Lung_Opacity,0.8356
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3606.png,Normal,Normal,0.9538,Normal,0.7797
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-792.png,Lung_Opacity,Lung_Opacity,0.8777,Normal,0.6296
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2884.png,COVID,COVID,0.9735,COVID,0.5413
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1531.png,COVID,Normal,0.9289,Normal,0.7709
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-741.png,COVID,COVID,0.9997,COVID,0.9948
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-280.png,Normal,Normal,0.7036,Viral Pneumonia,0.4635
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4661.png,Normal,Normal,0.8191,Normal,0.9214
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-767.png,Viral Pneumonia,Viral Pneumonia,0.997,Viral Pneumonia,0.9992
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1333.png,Lung_Opacity,Lung_Opacity,0.985,Lung_Opacity,0.7643
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5707.png,Normal,Normal,0.7968,Normal,0.6476
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-268.png,Viral Pneumonia,Viral Pneumonia,0.9958,Viral Pneumonia,0.9875
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3923.png,Lung_Opacity,Lung_Opacity,0.8848,Lung_Opacity,0.9155
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3102.png,Lung_Opacity,Lung_Opacity,0.9996,Lung_Opacity,0.9762
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1285.png,Lung_Opacity,Lung_Opacity,0.9955,Lung_Opacity,0.9426
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-926.png,Viral Pneumonia,Viral Pneumonia,0.9596,Viral Pneumonia,0.9749
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3611.png,Lung_Opacity,Lung_Opacity,0.999,Lung_Opacity,0.9274
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-174.png,Viral Pneumonia,Viral Pneumonia,0.9932,Viral Pneumonia,0.9845
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3671.png,Lung_Opacity,Lung_Opacity,0.7212,Lung_Opacity,0.3894
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2826.png,Lung_Opacity,Lung_Opacity,0.7939,Lung_Opacity,0.8912
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-341.png,Normal,Viral Pneumonia,0.7026,Viral Pneumonia,0.4939
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1724.png,Normal,Normal,0.9946,Normal,0.7777
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9686.png,Normal,Normal,0.9711,Normal,0.9373
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5818.png,Lung_Opacity,Lung_Opacity,0.9468,Lung_Opacity,0.7999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-792.png,Viral Pneumonia,Viral Pneumonia,0.9981,Viral Pneumonia,0.9926
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3552.png,Lung_Opacity,Lung_Opacity,0.9993,Lung_Opacity,0.9701
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-745.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9991
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3498.png,Normal,Normal,0.6516,Normal,0.8406
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2180.png,Lung_Opacity,Lung_Opacity,0.9969,Lung_Opacity,0.8338
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8986.png,Normal,Normal,0.6473,Lung_Opacity,0.5322
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4381.png,Normal,Normal,0.5829,Normal,0.8449
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-752.png,COVID,COVID,0.9514,COVID,0.7263
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9942.png,Normal,Normal,0.6622,Normal,0.8108
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-595.png,Viral Pneumonia,Viral Pneumonia,0.8848,Viral Pneumonia,0.9585
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1469.png,Lung_Opacity,Normal,0.8409,COVID,0.8429
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-712.png,Viral Pneumonia,Viral Pneumonia,0.9988,Viral Pneumonia,0.9982
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-873.png,Viral Pneumonia,Viral Pneumonia,0.998,Viral Pneumonia,0.997
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1563.png,Normal,Normal,0.8297,Normal,0.7348
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2858.png,Normal,Normal,0.9174,Normal,0.9352
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1269.png,COVID,Normal,0.5905,COVID,0.545
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2824.png,Normal,Normal,0.9364,Normal,0.9213
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6110.png,Normal,Normal,0.8187,COVID,0.8635
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2771.png,Lung_Opacity,Lung_Opacity,0.9498,Lung_Opacity,0.9479
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-472.png,Viral Pneumonia,Viral Pneumonia,0.9996,Viral Pneumonia,0.9959
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9675.png,Normal,COVID,0.4538,Normal,0.8836
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1646.png,COVID,COVID,0.9356,COVID,0.9008
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-302.png,Viral Pneumonia,Viral Pneumonia,0.9941,Viral Pneumonia,0.9957
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6917.png,Normal,Normal,0.7443,Normal,0.749
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2562.png,COVID,COVID,0.9671,COVID,0.6301
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-407.png,Lung_Opacity,Lung_Opacity,0.985,Lung_Opacity,0.8411
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3267.png,Lung_Opacity,Lung_Opacity,0.7413,COVID,0.5413
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5743.png,Lung_Opacity,Lung_Opacity,0.9792,Lung_Opacity,0.8516
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3011.png,Lung_Opacity,Lung_Opacity,0.9943,Lung_Opacity,0.9729
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-828.png,Viral Pneumonia,Viral Pneumonia,0.9922,Viral Pneumonia,0.966
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8607.png,Normal,Normal,0.7888,COVID,0.5943
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4836.png,Normal,Normal,0.8519,Normal,0.59
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7789.png,Normal,Normal,0.8185,Normal,0.5821
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-572.png,COVID,COVID,1.0,COVID,0.9907
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-205.png,COVID,COVID,0.9998,COVID,0.9995
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5836.png,Lung_Opacity,Lung_Opacity,0.9362,Lung_Opacity,0.9729
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1325.png,Viral Pneumonia,Viral Pneumonia,0.9998,Viral Pneumonia,0.9996
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1824.png,Normal,Normal,0.9183,Normal,0.8881
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2352.png,COVID,COVID,0.9206,COVID,0.5313
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2894.png,Normal,Normal,0.8164,Normal,0.8621
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1534.png,Normal,Normal,0.975,Normal,0.9489
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2405.png,COVID,Normal,0.7057,Normal,0.5323
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5771.png,Lung_Opacity,Lung_Opacity,0.9962,Lung_Opacity,0.9741
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-235.png,Viral Pneumonia,Viral Pneumonia,0.997,Viral Pneumonia,0.9719
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4099.png,Normal,Normal,0.9483,Normal,0.9688
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-253.png,COVID,COVID,0.9982,COVID,0.9408
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6515.png,Normal,Normal,0.9555,Normal,0.538
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4119.png,Lung_Opacity,Normal,0.7253,Normal,0.7139
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-377.png,Normal,Normal,0.8372,Normal,0.6354
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5713.png,Lung_Opacity,COVID,0.5217,Lung_Opacity,0.7014
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4238.png,Lung_Opacity,Lung_Opacity,0.9981,Lung_Opacity,0.8979
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-988.png,Viral Pneumonia,Viral Pneumonia,0.9246,Viral Pneumonia,0.9967
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3719.png,Lung_Opacity,Lung_Opacity,0.9977,Lung_Opacity,0.9184
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3379.png,Normal,Normal,0.9353,Normal,0.9117
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5603.png,Lung_Opacity,Lung_Opacity,0.857,Lung_Opacity,0.9769
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-706.png,Viral Pneumonia,Viral Pneumonia,0.9996,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3023.png,Normal,Normal,0.771,Normal,0.7437
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1863.png,COVID,COVID,0.9973,COVID,0.9221
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2604.png,COVID,Lung_Opacity,0.8288,Lung_Opacity,0.6145
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-687.png,Viral Pneumonia,Normal,0.6272,Viral Pneumonia,0.897
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9879.png,Normal,Normal,0.84,Normal,0.8547
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5752.png,Lung_Opacity,Lung_Opacity,0.987,Lung_Opacity,0.8054
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-667.png,COVID,COVID,0.4005,Normal,0.7944
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-998.png,COVID,Lung_Opacity,0.9611,COVID,0.7
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-775.png,Viral Pneumonia,Viral Pneumonia,0.9919,Viral Pneumonia,0.9788
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6102.png,Normal,COVID,0.89,Normal,0.7065
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-904.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9991
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2059.png,COVID,Normal,0.516,COVID,0.7539
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2502.png,COVID,COVID,0.9397,Normal,0.8806
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5371.png,Lung_Opacity,Lung_Opacity,0.9028,Lung_Opacity,0.8035
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1005.png,COVID,COVID,0.9443,COVID,0.9856
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-236.png,COVID,COVID,0.9461,COVID,0.9769
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-593.png,Lung_Opacity,Lung_Opacity,0.9583,Lung_Opacity,0.8587
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-689.png,Viral Pneumonia,Viral Pneumonia,0.972,Viral Pneumonia,0.7984
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3521.png,Normal,Normal,0.9728,Normal,0.9077
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4536.png,Lung_Opacity,Lung_Opacity,0.997,Lung_Opacity,0.9514
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4762.png,Lung_Opacity,Lung_Opacity,0.9743,Lung_Opacity,0.9451
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1883.png,COVID,Lung_Opacity,0.9031,Lung_Opacity,0.807
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2264.png,Normal,Normal,0.9073,Normal,0.8972
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3270.png,Lung_Opacity,Lung_Opacity,0.9978,Lung_Opacity,0.9531
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6370.png,Normal,COVID,0.3517,Normal,0.7625
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9628.png,Normal,Lung_Opacity,0.5818,Normal,0.7695
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6135.png,Normal,Normal,0.9718,Normal,0.7836
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-491.png,Lung_Opacity,Normal,0.9327,Normal,0.9147
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5001.png,Lung_Opacity,Lung_Opacity,0.9947,Lung_Opacity,0.9702
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7025.png,Normal,Normal,0.9592,Normal,0.9886
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2215.png,COVID,Normal,0.436,COVID,0.544
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7006.png,Normal,Normal,0.6478,Normal,0.7498
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5112.png,Lung_Opacity,Lung_Opacity,0.9938,Lung_Opacity,0.9471
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2113.png,COVID,COVID,0.8407,COVID,0.8055
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-94.png,COVID,Normal,0.6527,COVID,0.6602
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2824.png,COVID,COVID,0.9154,COVID,0.9726
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-851.png,Viral Pneumonia,Viral Pneumonia,0.9995,Viral Pneumonia,0.9996
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-448.png,COVID,COVID,0.9997,COVID,0.9873
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-552.png,COVID,COVID,1.0,COVID,0.999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2032.png,Normal,Normal,0.8462,Normal,0.5836
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-406.png,Normal,Normal,0.8126,Normal,0.6699
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6408.png,Normal,Normal,0.9847,Normal,0.9742
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-19.png,Viral Pneumonia,Viral Pneumonia,0.9988,Viral Pneumonia,0.9973
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1183.png,Viral Pneumonia,Viral Pneumonia,0.9985,Viral Pneumonia,0.9663
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9487.png,Normal,Normal,0.7365,Normal,0.9288
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8753.png,Normal,Normal,0.9633,Normal,0.9172
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3912.png,Normal,Normal,0.4298,Lung_Opacity,0.4383
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3074.png,COVID,Normal,0.6301,COVID,0.9493
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1335.png,Viral Pneumonia,Viral Pneumonia,0.9906,Viral Pneumonia,0.9945
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3488.png,Lung_Opacity,Normal,0.7499,Normal,0.45
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2402.png,COVID,COVID,0.9088,COVID,0.9501
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1027.png,COVID,COVID,0.8743,COVID,0.7788
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3539.png,Lung_Opacity,Lung_Opacity,0.984,Lung_Opacity,0.9342
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-948.png,Viral Pneumonia,Viral Pneumonia,0.8815,Viral Pneumonia,0.7048
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-44.png,Viral Pneumonia,Viral Pneumonia,0.9993,Viral Pneumonia,0.9261
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-110.png,Viral Pneumonia,Viral Pneumonia,0.9993,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1743.png,Normal,Normal,0.736,Normal,0.8751
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2140.png,Lung_Opacity,Lung_Opacity,0.8577,Lung_Opacity,0.9341
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3949.png,Normal,Normal,0.9878,Normal,0.9717
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1384.png,Lung_Opacity,Lung_Opacity,0.722,Lung_Opacity,0.8669
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8074.png,Normal,Normal,0.587,Normal,0.9511
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1317.png,Normal,Normal,0.7434,Normal,0.7654
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1252.png,COVID,COVID,0.9998,COVID,0.9895
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1147.png,Viral Pneumonia,Viral Pneumonia,0.9922,Viral Pneumonia,0.9925
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3348.png,Lung_Opacity,Lung_Opacity,0.9929,Lung_Opacity,0.8128
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-808.png,Lung_Opacity,Lung_Opacity,0.6422,Lung_Opacity,0.5857
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-216.png,Lung_Opacity,Lung_Opacity,0.8343,Lung_Opacity,0.608
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5976.png,Lung_Opacity,Lung_Opacity,0.9953,Lung_Opacity,0.8107
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1993.png,Lung_Opacity,COVID,0.5203,COVID,0.6722
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6474.png,Normal,Normal,0.9775,Normal,0.8367
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1607.png,COVID,COVID,0.9993,COVID,0.9978
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-834.png,Viral Pneumonia,Viral Pneumonia,0.9991,Viral Pneumonia,0.9989
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1424.png,COVID,Lung_Opacity,0.8959,COVID,0.6616
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2194.png,COVID,COVID,0.9831,COVID,0.6646
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-599.png,Viral Pneumonia,Viral Pneumonia,0.996,Viral Pneumonia,0.9275
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-460.png,COVID,COVID,0.9995,COVID,0.8847
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-618.png,Viral Pneumonia,Viral Pneumonia,0.9991,Viral Pneumonia,0.9996
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2306.png,COVID,COVID,0.8564,COVID,0.8797
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6933.png,Normal,Normal,0.589,Normal,0.5831
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2566.png,Normal,Normal,0.6746,Normal,0.573
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-75.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9853
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2431.png,COVID,Normal,0.5341,Normal,0.5484
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5884.png,Normal,Normal,0.98,Normal,0.8913
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7227.png,Normal,Normal,0.8801,Normal,0.8241
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3156.png,COVID,COVID,0.7924,Normal,0.755
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1662.png,COVID,Lung_Opacity,0.7363,COVID,0.954
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8871.png,Normal,Normal,0.8255,Normal,0.8812
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1212.png,Viral Pneumonia,Viral Pneumonia,0.9992,Viral Pneumonia,0.9982
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2563.png,Normal,Normal,0.9363,Normal,0.8843
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-911.png,Viral Pneumonia,Viral Pneumonia,0.9967,Viral Pneumonia,0.9939
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9307.png,Normal,Normal,0.965,Normal,0.9181
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-435.png,Viral Pneumonia,Viral Pneumonia,0.9908,Viral Pneumonia,0.9731
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1261.png,COVID,COVID,0.9909,COVID,0.9608
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2879.png,Normal,COVID,0.6844,Normal,0.5996
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-314.png,Lung_Opacity,Lung_Opacity,0.8856,Lung_Opacity,0.82
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5274.png,Lung_Opacity,Lung_Opacity,0.9807,Lung_Opacity,0.9925
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-721.png,Viral Pneumonia,Viral Pneumonia,0.9825,Viral Pneumonia,0.9989
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-49.png,Viral Pneumonia,Viral Pneumonia,0.9281,Viral Pneumonia,0.933
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-636.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9939
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4737.png,Lung_Opacity,Lung_Opacity,0.958,Lung_Opacity,0.9926
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2560.png,Normal,Lung_Opacity,0.9863,Lung_Opacity,0.9162
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-451.png,Viral Pneumonia,Viral Pneumonia,0.9917,Viral Pneumonia,0.9983
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3503.png,COVID,COVID,0.8526,COVID,0.6132
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-609.png,Viral Pneumonia,Viral Pneumonia,0.9993,Viral Pneumonia,0.9989
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-941.png,Viral Pneumonia,Viral Pneumonia,0.9848,Viral Pneumonia,0.9721
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1201.png,Viral Pneumonia,Viral Pneumonia,0.9199,Viral Pneumonia,0.6226
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-78.png,Viral Pneumonia,Viral Pneumonia,0.9948,Viral Pneumonia,0.9943
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2586.png,Normal,COVID,0.7225,Normal,0.4978
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2355.png,Lung_Opacity,COVID,0.3964,Normal,0.7258
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-350.png,Viral Pneumonia,Viral Pneumonia,0.9952,Viral Pneumonia,0.972
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1625.png,COVID,COVID,0.8745,Lung_Opacity,0.6171
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2489.png,COVID,COVID,0.924,COVID,0.9118
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4828.png,Lung_Opacity,Lung_Opacity,0.7703,COVID,0.7608
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4314.png,Lung_Opacity,Lung_Opacity,0.9062,Lung_Opacity,0.8538
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7707.png,Normal,Normal,0.9693,Normal,0.956
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-210.png,Lung_Opacity,Lung_Opacity,0.9105,Lung_Opacity,0.9845
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-320.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9981
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-812.png,Normal,Normal,0.8833,Normal,0.9891
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-615.png,Viral Pneumonia,Viral Pneumonia,0.818,Viral Pneumonia,0.928
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1636.png,Normal,Normal,0.8932,Normal,0.7242
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7399.png,Normal,Normal,0.8636,Normal,0.835
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2506.png,Normal,Normal,0.9041,Normal,0.5673
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1021.png,Viral Pneumonia,Viral Pneumonia,0.9868,Viral Pneumonia,0.9998
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1608.png,Lung_Opacity,Normal,0.5385,COVID,0.5437
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-815.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9468
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3537.png,COVID,COVID,0.9834,COVID,0.9547
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9724.png,Normal,Normal,0.9218,Normal,0.7456
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1685.png,Lung_Opacity,Lung_Opacity,0.9871,Lung_Opacity,0.9372
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3872.png,Normal,Lung_Opacity,0.8151,COVID,0.639
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-919.png,Lung_Opacity,Lung_Opacity,0.9346,Lung_Opacity,0.5939
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-234.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9961
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9836.png,Normal,COVID,0.426,Normal,0.52
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1227.png,Viral Pneumonia,Viral Pneumonia,0.9998,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-716.png,Viral Pneumonia,Viral Pneumonia,0.9866,Viral Pneumonia,0.9981
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8065.png,Normal,Normal,0.7153,Normal,0.4963
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4225.png,Lung_Opacity,Lung_Opacity,0.9899,Lung_Opacity,0.9892
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4893.png,Lung_Opacity,Normal,0.4894,Lung_Opacity,0.5489
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-675.png,Viral Pneumonia,Viral Pneumonia,0.9994,Viral Pneumonia,0.9991
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-212.png,COVID,COVID,0.9173,COVID,0.6263
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1954.png,COVID,COVID,0.9424,COVID,0.8026
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5073.png,Lung_Opacity,Lung_Opacity,0.8674,Lung_Opacity,0.9015
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4343.png,Normal,Normal,0.6429,COVID,0.6149
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-380.png,Lung_Opacity,Lung_Opacity,0.6679,Lung_Opacity,0.8936
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4517.png,Normal,Normal,0.9894,Normal,0.9472
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4305.png,Lung_Opacity,Lung_Opacity,0.9123,Lung_Opacity,0.9415
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-805.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9992
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5184.png,Normal,Normal,0.6131,Normal,0.7529
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-7.png,Viral Pneumonia,Viral Pneumonia,0.9989,Viral Pneumonia,0.9988
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9559.png,Normal,Normal,0.5394,Normal,0.6126
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2512.png,Lung_Opacity,Lung_Opacity,0.9802,Lung_Opacity,0.9576
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6096.png,Normal,Normal,0.9452,Normal,0.9498
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7157.png,Normal,Normal,0.965,Normal,0.7334
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1046.png,Viral Pneumonia,Viral Pneumonia,0.9985,Viral Pneumonia,0.9973
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-763.png,COVID,Normal,0.4948,COVID,0.7711
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-719.png,COVID,COVID,0.9935,COVID,0.9614
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-5183.png,Normal,Lung_Opacity,0.5207,COVID,0.5536
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1138.png,Viral Pneumonia,Viral Pneumonia,0.9772,Viral Pneumonia,0.8779
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4369.png,Normal,Normal,0.7571,Normal,0.7277
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-776.png,Lung_Opacity,Lung_Opacity,0.9878,Lung_Opacity,0.9425
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9007.png,Normal,Normal,0.9593,Normal,0.9463
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3217.png,COVID,COVID,0.6151,COVID,0.974
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1849.png,COVID,COVID,0.7147,COVID,0.7972
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1896.png,COVID,COVID,0.3917,Lung_Opacity,0.5066
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2092.png,COVID,COVID,0.9738,COVID,0.8652
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6384.png,Normal,Normal,0.7591,Normal,0.5095
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-909.png,Viral Pneumonia,Viral Pneumonia,0.8382,Viral Pneumonia,0.9958
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2265.png,Lung_Opacity,Lung_Opacity,0.9497,Lung_Opacity,0.9113
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1827.png,COVID,COVID,0.9781,COVID,0.9883
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1267.png,Viral Pneumonia,Viral Pneumonia,0.997,Viral Pneumonia,0.99
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1346.png,Normal,Normal,0.7935,Normal,0.688
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5564.png,Lung_Opacity,Lung_Opacity,0.6956,Lung_Opacity,0.4484
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1707.png,COVID,COVID,0.892,COVID,0.9694
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-2061.png,Lung_Opacity,Lung_Opacity,0.9916,Lung_Opacity,0.9145
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1043.png,COVID,COVID,0.9957,COVID,0.9828
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2878.png,COVID,Lung_Opacity,0.8392,COVID,0.8723
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4524.png,Lung_Opacity,Lung_Opacity,0.6156,Lung_Opacity,0.5204
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-647.png,Viral Pneumonia,Viral Pneumonia,0.9987,Viral Pneumonia,0.998
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2419.png,Normal,COVID,0.4315,Normal,0.7982
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1188.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9958
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-151.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9927
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7816.png,Normal,Normal,0.9726,Normal,0.8829
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2778.png,COVID,COVID,0.7636,Normal,0.7504
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2535.png,Normal,COVID,0.8582,Normal,0.4765
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-637.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9986
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1938.png,COVID,COVID,0.9329,COVID,0.6928
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-792.png,COVID,COVID,0.9916,COVID,0.9868
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-6011.png,Lung_Opacity,Lung_Opacity,0.9591,Lung_Opacity,0.9664
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-762.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1097.png,Viral Pneumonia,Viral Pneumonia,0.9942,Viral Pneumonia,0.9694
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5507.png,Lung_Opacity,Lung_Opacity,0.6087,Normal,0.6819
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3361.png,COVID,COVID,0.9942,COVID,0.9697
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-622.png,Viral Pneumonia,Viral Pneumonia,0.9156,Normal,0.5904
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-100.png,COVID,COVID,0.9825,COVID,0.9259
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5673.png,Lung_Opacity,Lung_Opacity,0.722,Normal,0.5026
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2724.png,Normal,Normal,0.9754,Normal,0.8778
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1777.png,COVID,Lung_Opacity,0.491,COVID,0.9205
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3195.png,COVID,COVID,0.6996,Normal,0.4315
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-4950.png,Normal,Normal,0.5118,Normal,0.6706
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-554.png,Lung_Opacity,Lung_Opacity,0.9995,Lung_Opacity,0.7552
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-436.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.9984
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-1590.png,Lung_Opacity,Lung_Opacity,0.9265,Lung_Opacity,0.8788
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-56.png,Viral Pneumonia,Viral Pneumonia,0.9995,Viral Pneumonia,0.9939
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3523.png,COVID,COVID,0.8842,COVID,0.9309
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-682.png,Viral Pneumonia,Viral Pneumonia,0.9993,Viral Pneumonia,0.9806
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3059.png,COVID,COVID,0.7158,COVID,0.9519
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9908.png,Normal,Normal,0.5702,Normal,0.4761
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-6559.png,Normal,Normal,0.7104,Normal,0.9807
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2754.png,COVID,COVID,0.9127,COVID,0.9804
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-713.png,Viral Pneumonia,Viral Pneumonia,0.8664,Viral Pneumonia,0.9988
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-299.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,0.999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-8979.png,Normal,Normal,0.6935,Normal,0.754
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1913.png,COVID,COVID,0.7028,Lung_Opacity,0.6732
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-821.png,Viral Pneumonia,Viral Pneumonia,0.9998,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-966.png,Lung_Opacity,Lung_Opacity,0.9668,Lung_Opacity,0.9146
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-362.png,Viral Pneumonia,Viral Pneumonia,0.9995,Viral Pneumonia,0.9852
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-381.png,Viral Pneumonia,Viral Pneumonia,0.8624,Viral Pneumonia,0.8782
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-2494.png,Normal,Normal,0.9681,Normal,0.8375
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-1336.png,Normal,Normal,0.916,Normal,0.9599
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2784.png,COVID,COVID,0.9518,COVID,0.9837
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-44.png,Normal,Normal,0.9935,Normal,0.9666
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9940.png,Normal,Normal,0.9559,Normal,0.7775
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3200.png,COVID,COVID,0.9985,COVID,0.994
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-48.png,Lung_Opacity,Lung_Opacity,0.9678,Lung_Opacity,0.8704
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-506.png,Viral Pneumonia,Viral Pneumonia,0.9924,Viral Pneumonia,0.9785
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-1462.png,COVID,COVID,0.931,COVID,0.9914
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-134.png,COVID,COVID,0.7761,COVID,0.9552
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-720.png,Viral Pneumonia,Viral Pneumonia,0.9903,Viral Pneumonia,0.9999
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-31.png,COVID,COVID,0.759,COVID,0.9783
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-425.png,COVID,COVID,0.9727,COVID,0.9396
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-4651.png,Lung_Opacity,Lung_Opacity,0.9531,Lung_Opacity,0.9445
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-849.png,Viral Pneumonia,Viral Pneumonia,0.9931,Viral Pneumonia,0.9987
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-9541.png,Normal,Normal,0.9764,Normal,0.9843
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1256.png,Viral Pneumonia,Viral Pneumonia,0.9959,Viral Pneumonia,0.9927
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1204.png,Viral Pneumonia,Viral Pneumonia,0.9892,Viral Pneumonia,0.9294
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2242.png,COVID,COVID,0.9898,COVID,0.9933
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-5243.png,Lung_Opacity,Lung_Opacity,0.9931,Lung_Opacity,0.9215
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-10175.png,Normal,Normal,0.872,Normal,0.7127
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-270.png,Viral Pneumonia,Viral Pneumonia,0.9999,Viral Pneumonia,1.0
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-26.png,Viral Pneumonia,Viral Pneumonia,0.9691,Viral Pneumonia,0.9993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Lung_Opacity/images/Lung_Opacity-3714.png,Lung_Opacity,Lung_Opacity,0.9967,Lung_Opacity,0.925
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-3035.png,Normal,Normal,0.4328,Normal,0.9424
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-604.png,COVID,COVID,0.5012,COVID,0.9259
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-898.png,Viral Pneumonia,Viral Pneumonia,1.0,Viral Pneumonia,0.9466
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-2994.png,COVID,COVID,0.9893,COVID,0.9843
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-967.png,COVID,COVID,0.9716,COVID,0.9743
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1203.png,Viral Pneumonia,Viral Pneumonia,0.9997,Viral Pneumonia,0.9974
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-3489.png,COVID,COVID,0.9516,COVID,0.8692
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-1181.png,Viral Pneumonia,Viral Pneumonia,0.9929,Viral Pneumonia,0.9795
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Viral Pneumonia/images/Viral Pneumonia-264.png,Viral Pneumonia,Viral Pneumonia,0.9983,Viral Pneumonia,0.9993
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/Normal/images/Normal-7847.png,Normal,Normal,0.929,Normal,0.8701
+/kaggle/input/covid19-radiography-database/COVID-19_Radiography_Dataset/COVID/images/COVID-315.png,COVID,COVID,0.9965,COVID,0.9773

@@ -1,0 +1,195 @@
+{
+  "project": "Klasifikasi Penyakit Paru pada Citra Chest X-Ray (MobileNetV2, DenseNet121, Grad-CAM)",
+  "debug_run": false,
+  "dataset": {
+    "source": "https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database",
+    "classes": [
+      "COVID",
+      "Lung_Opacity",
+      "Normal",
+      "Viral Pneumonia"
+    ],
+    "original_counts_all": {
+      "COVID": 3616,
+      "Lung_Opacity": 6012,
+      "Normal": 10192,
+      "Viral Pneumonia": 1345
+    },
+    "sampled_counts": {
+      "COVID": 1500,
+      "Lung_Opacity": 1500,
+      "Normal": 1500,
+      "Viral Pneumonia": 1345
+    },
+    "split_counts": {
+      "train_original": 4091,
+      "val": 877,
+      "test": 877
+    },
+    "augmented_train": {
+      "COVID": 0,
+      "Lung_Opacity": 0,
+      "Normal": 0,
+      "Viral Pneumonia": 109
+    },
+    "train_final_total": 4200
+  },
+  "config": {
+    "seed": 42,
+    "img_size": 224,
+    "batch_size": 32,
+    "max_per_class": 1500,
+    "split": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "max_aug_ratio": 4,
+    "epochs_max": 20,
+    "learning_rate": 0.001,
+    "dropout": 0.3,
+    "weights": "imagenet"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "gpu": [
+      "/physical_device:GPU:0"
+    ],
+    "colab": true
+  },
+  "best_model": "MobileNetV2",
+  "models": {
+    "MobileNetV2": {
+      "accuracy": 0.8665906499429875,
+      "macro_precision": 0.8692924545559502,
+      "macro_recall": 0.8698734873487349,
+      "macro_f1": 0.8691599437333304,
+      "per_class": {
+        "COVID": {
+          "precision": 0.8663594470046083,
+          "recall": 0.8355555555555556,
+          "f1": 0.8506787330316742,
+          "support": 225
+        },
+        "Lung_Opacity": {
+          "precision": 0.8364485981308412,
+          "recall": 0.7955555555555556,
+          "f1": 0.8154897494305239,
+          "support": 225
+        },
+        "Normal": {
+          "precision": 0.803347280334728,
+          "recall": 0.8533333333333334,
+          "f1": 0.8275862068965517,
+          "support": 225
+        },
+        "Viral Pneumonia": {
+          "precision": 0.9710144927536232,
+          "recall": 0.995049504950495,
+          "f1": 0.9828850855745721,
+          "support": 202
+        }
+      },
+      "confusion_matrix": [
+        [
+          188,
+          17,
+          19,
+          1
+        ],
+        [
+          19,
+          179,
+          27,
+          0
+        ],
+        [
+          10,
+          18,
+          192,
+          5
+        ],
+        [
+          0,
+          0,
+          1,
+          201
+        ]
+      ],
+      "params_total": 2263108,
+      "params_trainable": 5124,
+      "train_seconds": 348.0528030395508,
+      "epochs_run": 20,
+      "best_epoch": 18,
+      "predict_ms_per_image": 11.97375702069586,
+      "file_size_mb": 9.68
+    },
+    "DenseNet121": {
+      "accuracy": 0.8608893956670467,
+      "macro_precision": 0.8652024727767694,
+      "macro_recall": 0.864064906490649,
+      "macro_f1": 0.8636490944084639,
+      "per_class": {
+        "COVID": {
+          "precision": 0.84375,
+          "recall": 0.84,
+          "f1": 0.8418708240534521,
+          "support": 225
+        },
+        "Lung_Opacity": {
+          "precision": 0.8472906403940886,
+          "recall": 0.7644444444444445,
+          "f1": 0.8037383177570093,
+          "support": 225
+        },
+        "Normal": {
+          "precision": 0.7894736842105263,
+          "recall": 0.8666666666666667,
+          "f1": 0.826271186440678,
+          "support": 225
+        },
+        "Viral Pneumonia": {
+          "precision": 0.9802955665024631,
+          "recall": 0.9851485148514851,
+          "f1": 0.9827160493827161,
+          "support": 202
+        }
+      },
+      "confusion_matrix": [
+        [
+          189,
+          15,
+          21,
+          0
+        ],
+        [
+          24,
+          172,
+          28,
+          1
+        ],
+        [
+          11,
+          16,
+          195,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          199
+        ]
+      ],
+      "params_total": 7041604,
+      "params_trainable": 4100,
+      "train_seconds": 569.0663027763367,
+      "epochs_run": 20,
+      "best_epoch": 18,
+      "predict_ms_per_image": 30.50833281252784,
+      "file_size_mb": 29.71
+    }
+  }
+}
