@@ -128,5 +128,3 @@ Python, TensorFlow/Keras, scikit-learn, Streamlit, Altair, Matplotlib, Pandas.
 
 ## Kontributor
 Widya Kusuma
-#   c h e s t - x r a y - l u n g - d i s e a s e - c l a s s i f i c a t i o n  
- 
