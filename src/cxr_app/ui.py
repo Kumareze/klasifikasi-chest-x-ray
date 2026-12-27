@@ -156,8 +156,8 @@ def pick_sample(path):
 def page_detect():
     st.header("Coba Deteksi")
     st.warning(DISCLAIMER)
-    with st.expander("Pengaturan lanjutan"):
-        name = st.radio("Model AI", list(MODELS), horizontal=True, key="model_name")
+    name = st.radio("Pilih model AI", list(MODELS), horizontal=True, key="model_name",
+                    captions=["Ringan dan cepat", "Lebih besar dan lebih lambat"])
     upload = st.file_uploader("Unggah foto rontgen dada (PNG atau JPG)", type=["png", "jpg", "jpeg"],
                               key=f"up{st.session_state.get('up_n', 0)}")
     samples = [c for c in CLASS_NAMES if (SAMPLE_DIR / f"{c}.png").exists()]
