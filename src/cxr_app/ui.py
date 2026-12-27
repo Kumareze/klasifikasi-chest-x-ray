@@ -136,7 +136,7 @@ def page_home():
              "akhirnya yang dilatih. Grad-CAM dipakai untuk memeriksa bagian gambar yang memengaruhi jawaban.")
     st.subheader("Batasan")
     st.markdown("- Model kadang memperhatikan huruf penanda, tepi, atau bingkai gambar.\n"
-                "- Gambar selain rontgen dada tetap diberi salah satu dari 4 kategori.\n"
+                "- Saringan gambar hanya menolak gambar berwarna atau polos; foto hitam putih lain masih bisa lolos.\n"
                 "- Tidak ada ID pasien, sehingga skor uji bisa terlalu optimistis.\n"
                 "- Belum diuji pada data dari luar dataset ini.")
     st.subheader("Data, kode, dan rujukan")
@@ -146,6 +146,21 @@ def page_home():
     if REPO_URL:
         st.link_button("Kode di GitHub", REPO_URL)
     st.caption(f"Widya Kusuma, Informatika UMM. {DISCLAIMER}")
+
+
+def looks_like_xray(source):
+    """Saringan sederhana: rontgen hampir abu-abu dan punya variasi gelap-terang."""
+    try:
+        img = Image.open(source).convert("RGB").resize((128, 128))
+    except OSError:
+        return False
+    a = np.asarray(img, dtype=np.float32)
+    colorfulness = (a.max(axis=2) - a.min(axis=2)).mean()
+    return bool(colorfulness < 15 and a.mean(axis=2).std() > 25)
+
+
+NOT_XRAY = ("Gambar tidak sesuai. Ini tidak terlihat seperti foto rontgen dada. "
+            "Unggah foto rontgen dada (hitam putih).")
 
 
 def pick_sample(path):
@@ -169,6 +184,9 @@ def page_detect():
             col.button(INFO[c][0], key=f"s_{c}", on_click=pick_sample, args=(path,), width="stretch")
     source = upload or st.session_state.get("sample")
     if not source:
+        return
+    if not looks_like_xray(source):
+        st.error(NOT_XRAY)
         return
     cfg = MODELS[name]
     try:
@@ -235,6 +253,8 @@ def page_results():
 
     st.subheader("Data yang dipakai")
     split = data["split_counts"]
+    total = split["train_original"] + split["val"] + split["test"]
+    st.metric("Total gambar asli", f"{total:,}".replace(",", "."))
     cards([("📚", f"{split['train_original']} gambar latih", "Dipakai model untuk belajar."),
            ("📝", f"{split['val']} gambar validasi", "Untuk memantau proses belajar."),
            ("🎯", f"{split['test']} gambar uji", "Ujian akhir, tidak dipakai saat belajar.")])
@@ -296,6 +316,9 @@ def page_compare():
                     index=None) if samples else None
     source = upload or (SAMPLE_DIR / f"{pick}.png" if pick else None)
     if not source:
+        return
+    if not looks_like_xray(source):
+        st.error(NOT_XRAY)
         return
     answers = []
     for col, (name, cfg) in zip(st.columns(len(MODELS)), MODELS.items()):
