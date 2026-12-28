@@ -27,7 +27,13 @@ INFO = {
 DISCLAIMER = "Ini proyek edukasi, bukan pengganti dokter. Kalau ada keluhan, periksakan ke tenaga medis."
 
 CSS = f"""<style>
-.block-container{{max-width:1080px;padding-top:4.5rem}}
+.block-container{{max-width:1080px;padding-top:2rem !important}}
+header[data-testid="stHeader"]{{display:none}}
+.st-key-nav{{background:#fff;border:1px solid #DDE1E6;border-radius:16px;padding:10px;box-shadow:0 4px 14px rgba(15,98,254,.10);margin-bottom:1.2rem}}
+.st-key-nav button{{min-height:3.4rem;border-radius:12px;border:0;background:#F0F5FF;color:#1F3A66}}
+.st-key-nav button p{{font-size:1.12rem;font-weight:600}}
+.st-key-nav button:hover{{background:#DCE8FF;color:{ACCENT}}}
+.st-key-nav button[kind="primary"],.st-key-nav button[data-testid="stBaseButton-primary"]{{background:linear-gradient(135deg,{ACCENT},#4589FF);color:#fff;box-shadow:0 4px 10px rgba(15,98,254,.35)}}
 .hero{{background:#fff;border:1px solid #DDE1E6;border-radius:12px;padding:2.2rem;margin:.5rem 0 1rem}}
 .hero h1{{margin:0;padding:0;font-size:2rem}} .hero p{{color:#525F6F;font-size:1.1rem;margin:.7rem 0 0}}
 .card{{background:#fff;border:1px solid #DDE1E6;border-radius:12px;padding:1.1rem;height:100%;margin-bottom:.6rem}}
@@ -346,6 +352,9 @@ def page_compare():
 
 def main():
     st.markdown(CSS, unsafe_allow_html=True)
-    st.session_state.setdefault("page", PAGES[0])
-    page = st.segmented_control("Menu", PAGES, key="page", label_visibility="collapsed") or PAGES[0]
-    dict(zip(PAGES, [page_home, page_detect, page_compare, page_results]))[page]()
+    current = st.session_state.setdefault("page", PAGES[0])
+    with st.container(key="nav"):
+        for col, name, icon in zip(st.columns(len(PAGES)), PAGES, ["🏠", "🔍", "⚖️", "📊"]):
+            col.button(f"{icon} {name}", key=f"nav_{name}", on_click=go, args=(name,), width="stretch",
+                       type="primary" if name == current else "secondary")
+    dict(zip(PAGES, [page_home, page_detect, page_compare, page_results]))[current]()
