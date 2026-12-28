@@ -27,7 +27,7 @@ INFO = {
 DISCLAIMER = "Ini proyek edukasi, bukan pengganti dokter. Kalau ada keluhan, periksakan ke tenaga medis."
 
 CSS = f"""<style>
-.block-container{{max-width:1080px;padding-top:2rem}}
+.block-container{{max-width:1080px;padding-top:4.5rem}}
 .hero{{background:#fff;border:1px solid #DDE1E6;border-radius:12px;padding:2.2rem;margin:.5rem 0 1rem}}
 .hero h1{{margin:0;padding:0;font-size:2rem}} .hero p{{color:#525F6F;font-size:1.1rem;margin:.7rem 0 0}}
 .card{{background:#fff;border:1px solid #DDE1E6;border-radius:12px;padding:1.1rem;height:100%;margin-bottom:.6rem}}
