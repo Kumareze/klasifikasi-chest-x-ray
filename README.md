@@ -245,7 +245,7 @@ print(CLASS_NAMES[probs.argmax()], f"{probs.max():.2%}")
 
 ## 🌐 Live Demo
 
-Link demo: `TBD - isi setelah deploy di Streamlit Community Cloud`
+Link demo: `https://klasifikasi-chest-x-ray.streamlit.app/`
 
 ---
 
